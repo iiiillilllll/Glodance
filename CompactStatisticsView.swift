@@ -292,7 +292,8 @@ final class CompactStatisticsView: NSView {
             return self.sharedLightField(in: self.hours)
         }
         let scroll = NSScrollView()
-        scroll.hasVerticalScroller = true; scroll.autohidesScrollers = true; scroll.drawsBackground = false
+        scroll.hasVerticalScroller = false
+        scroll.drawsBackground = false
         scroll.horizontalScrollElasticity = .none
         scroll.translatesAutoresizingMaskIntoConstraints = false; addSubview(scroll)
         NSLayoutConstraint.activate([
